@@ -6,7 +6,8 @@ This is a Shiny web application for performing descriptive statistics and visual
 
 ### 📂 Upload .csv, .xlsx, .xls, or .txt files
 
-![](https://github.com/sajanraju/SimDescStatApp/blob/main/Images/upload_file.png)
+
+<img src="https://github.com/sajanraju/SimDescStatApp/blob/main/Images/upload_file.png?raw=true" width="400"/>
 
 ### 📊 Summary statistics:
 
@@ -18,9 +19,8 @@ For categorical variables: Counts and Proportions
 
 🎻 Violin plots for numeric variables split by outcome variable
 
-![](https://github.com/sajanraju/SimDescStatApp/blob/main/Images/summary_table.png)
+<img src="https://github.com/sajanraju/SimDescStatApp/blob/main/Images/summary_table.png?raw=true" width="500"/>
 
 
 ### 📥 Download summary stats as CSV and formatted tables as HTML
 
-![](https://github.com/sajanraju/SimDescStatApp/blob/main/Images/descriptive_table.png)
