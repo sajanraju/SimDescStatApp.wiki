@@ -13,6 +13,10 @@ Run the setup in R or RStudio
 
 ### - Download the contents of the app folder
 
+https://github.com/sajanraju/SimDescStatApp/tree/main/app
+
+Save both the files in one folder
+
 ### - Set your working directory in R:
 
 ```r
