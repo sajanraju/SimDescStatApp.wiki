@@ -25,3 +25,11 @@ For categorical variables: Counts and Proportions
 ### 📥 Download summary stats as CSV and formatted tables as HTML
 
 <img src="https://github.com/sajanraju/SimDescStatApp/blob/main/Images/descriptive_table.png?raw=true" width="600"/>
+
+
+
+
+**How to use this app**
+
+[Read more ....](https://github.com/sajanraju/SimDescStatApp/wiki/How-to-use)
+
