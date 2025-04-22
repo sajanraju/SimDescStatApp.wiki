@@ -1,59 +1,89 @@
+<br>
 
 # 🔧 How to Use
 
 You can use this app in two ways:
 
-- Create a standalone desktop app, or
+- ✅ Create a standalone Shiny app
 
-- Run the Shiny script directly in R or RStudio.
+- ▶️ Run the Shiny script directly in R or RStudio
 
-
-# 1. Create the Standalone App
-Run the setup in R or RStudio
-
-### - Download the contents of the app folder
-
-https://github.com/sajanraju/SimDescStatApp/tree/main/app
-
-Save both the files in one folder
-
-### - Set your working directory in R:
-
-```r
-setwd("/path/to/downloaded/app")
-source("create_app.R")
-
-```
-Then in your terminal, run the following command:
-
-``` ./launch.sh ```
-
-The app will open in a new window or in your browser.
+<br>
 
 
+# 1. 🖥️ Create the Standalone Shiny App
 
+### 📥 Step 1: Download the App Files
 
+Download the contents of the app folder from:
 
-# 2. Use the Shiny App in R/RStudio
+🔗 [GitHub App Folder](https://github.com/sajanraju/SimDescStatApp/tree/main/app)
 
-📦 Requirements
+Make sure to save the following files in the same folder:
 
-Install these R packages: if needed, 
+- ```app.R```
+
+- ```create_app.R```
+
+- ```make_app.sh```
+
+### 💻 Step 2: Run the Setup
+
+Open your terminal and run:
 
 ```
-install.packages(c("shiny", "shinywidgets", "shinyBS", "DT", "dplyr", "bslib"))
 
-## Other packages you might need, if its not installed already
+cd /path/to/downloaded/app   # Navigate to the folder
+ls                           # You should see: app.R create_app.R make_app.sh
+
+
+# Make the script executable (if needed)
+chmod +x make_app.sh
+
+
+# Run the setup script
+./make_app.sh
+
+```
+
+If everything runs correctly, you'll see:
+
+### ✅ App structure initialized successfully. You can run the launch.sh now
+
+### 🚀 Step 3: Launch the App
+Now, run the following to open the app:
+
+````
+./launch.sh
+````
+
+The app will open in a new window or browser.
+
+ℹ️ You can launch the app anytime by rerunning ```./launch.sh```.
+
+<br><br>
+
+
+# 2. 📊 Use the App in R/RStudio
+
+📦 Required R Packages
+
+### Install these packages (only if not already installed):
+```
+install.packages(c("shiny", "shinyWidgets", "shinyBS", "DT", "dplyr", "bslib"))
+
+# Optional (if missing)
 # install.packages(c("readr", "readxl", "gtsummary", "ggplot2", "tools", "gt", "moments"))
 ```
 
-## ▶️ Run the App
+### ▶️ Run the App
 
 ```
-# Set working directory to where app.R is saved
+setwd("/path/to/downloaded/app") # Navigate to the folder
+
+# Option 1: From R console
 shiny::runApp("app.R")
 
-# Or open in browser directly
+# Option 2: Launch directly in browser
 shinyApp(ui, server, options = list(launch.browser = TRUE))
 ```
-
