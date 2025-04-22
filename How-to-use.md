@@ -41,8 +41,11 @@ The app will open in a new window or in your browser.
 Install these R packages:
 
 ```
-install.packages(c("shiny", "readr", "readxl", "gtsummary", "ggplot2", 
-                   "dplyr", "DT", "tools", "gt", "moments"))
+install.packages(c("shiny", "shinywidgets", "shinyBS", "DT", "dplyr", bslib))
+
+## Other packages you might need, if its not installed already
+# install.packages(c("shiny", "readr", "readxl", "gtsummary", "ggplot2", 
+#                   "dplyr", "DT", "tools", "gt", "moments"))
 ```
 
 ## ▶️ Run the App
