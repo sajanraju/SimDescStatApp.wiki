@@ -1,6 +1,8 @@
 # Simple Interactive Descriptive Statistics App
 
-This is a Shiny web application for performing descriptive statistics and visualizations on uploaded datasets. Designed to be user-friendly and interactive, the app is especially useful for clinicians, students, and researchers working with CSV, Excel, or TXT files.
+This is a Shiny web application for performing descriptive statistics and visualizations on uploaded datasets. Designed to be user-friendly and interactive, the app is especially useful for clinicians, students, and researchers working with CSV, Excel, or TXT files. 
+[How to use ....](https://github.com/sajanraju/SimDescStatApp/wiki/How-to-use)
+
 
 ## 🚀 Features
 
