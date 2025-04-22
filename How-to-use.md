@@ -38,14 +38,13 @@ The app will open in a new window or in your browser.
 
 📦 Requirements
 
-Install these R packages:
+Install these R packages: if needed, 
 
 ```
-install.packages(c("shiny", "shinywidgets", "shinyBS", "DT", "dplyr", bslib))
+install.packages(c("shiny", "shinywidgets", "shinyBS", "DT", "dplyr", "bslib"))
 
 ## Other packages you might need, if its not installed already
-# install.packages(c("shiny", "readr", "readxl", "gtsummary", "ggplot2", 
-#                   "dplyr", "DT", "tools", "gt", "moments"))
+# install.packages(c("readr", "readxl", "gtsummary", "ggplot2", "tools", "gt", "moments"))
 ```
 
 ## ▶️ Run the App
