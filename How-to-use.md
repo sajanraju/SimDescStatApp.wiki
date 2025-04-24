@@ -87,3 +87,12 @@ shiny::runApp("app.R")
 # Option 2: Launch directly in browser
 shinyApp(ui, server, options = list(launch.browser = TRUE))
 ```
+
+
+## 🚧 Still facing issues setting up the app?
+
+No worries! You can use the **online version** instead — just make sure your data is anonymized before uploading.
+
+### 👉 [Launch Online App](https://sajancr.shinyapps.io/SimDescStat/)
+
+> ⚠️ **Note**: Ensure your dataset does not contain any personally identifiable information (PII).
